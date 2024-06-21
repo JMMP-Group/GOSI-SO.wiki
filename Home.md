@@ -1,1 +1,1 @@
-Welcome to the GOSI-SO wiki!
+[1. Setting up standard ISF with zps and isf melt climatology in NEMO 4.2.2](https://github.com/JMMP-Group/GOSI-SO/wiki/Setting-standard-ISF-with-zps-and-isfmelt-climatology-(NEMO-4.2.2))
